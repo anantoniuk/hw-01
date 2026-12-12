@@ -1,0 +1,42 @@
+.img {
+  width: 400px;
+  margin-inline: auto;
+  border-radius: 5px;
+  &:hover {
+    animation: moveImg 4s ease-in-out infinite;
+  }
+}
+.link {
+  font-size: 25px;
+  font-weight: 700;
+  color: pink;
+  text-decoration: none;
+  transition: color ease 0.5s;
+  &:hover {
+    color: crimson;
+  }
+}
+
+.list {
+  list-style: none;
+}
+.text {
+  transition: font-weight ease 0.5s;
+  &:hover {
+    font-weight: 700;
+  }
+}
+
+@keyframes moveImg {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(0.9);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
